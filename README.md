@@ -11,7 +11,7 @@ poetry install
 ## Run
 
 ```bash
-poetry run uvicorn main:app --reload
+poetry run uvicorn cloud_solutions_demo_app.main:app --reload
 ```
 
 Then visit:

@@ -4,8 +4,7 @@ version = "0.1.0"
 description = "Tiny FastAPI app that returns a useless fact"
 authors = ["Your Name <you@example.com>"]
 readme = "README.md"
-packages = []
-package-mode = false
+packages = [{ include = "cloud_solutions_demo_app" }]
 
 [tool.poetry.dependencies]
 python = "^3.11"
